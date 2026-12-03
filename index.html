@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://shiftatmidnight.cc/">
+  <title>Shift At Midnight - Play Free Online in Browser | Unblocked WebGL Edition</title>
+  <meta name="description"
+    content="Play Shift At Midnight free online in your web browser! No download required. Experience 1-3 player co-op detective horror. Interrogate creepy customers, spot doppelgangers, and survive the night shift.">
+  <meta name="keywords"
+    content="Shift At Midnight online, play Shift At Midnight free, Shift At Midnight browser version, Shift At Midnight unblocked, free horror web game, WebGL horror demo, play online free no download">
+
+  <!-- Social & Open Graph Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shift At Midnight - Play Free Online in Web Browser">
+  <meta property="og:description"
+    content="Play Shift At Midnight free online in your browser! Spot shape-shifting doppelgangers pretending to be human. Zero downloads required.">
+  <meta property="og:image" content="imgs/official_poster.webp">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4VDKLC7ER5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-4VDKLC7ER5');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7086224423796844"
+       crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       Header Navbar Component
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="index.html" class="brand-logo">
+        SHIFT AT <span class="highlight">MIDNIGHT</span>
+      </a>
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="global-search-input" class="search-input" placeholder="Search guides, web demo..."
+          aria-label="Search content">
+      </div>
+    </div>
+
+    <nav class="header-nav">
+      <a href="index.html" class="active">HOME</a>
+      <a href="story.html">STORY</a>
+      <a href="characters.html">CHARACTERS</a>
+      <a href="gameplay.html">GAMEPLAY</a>
+      <a href="blog.html">BLOG</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn-primary btn-play-demo" id="nav-btn-play">
+        <span>PLAY FREE</span>
+      </button>
+      <a href="https://store.steampowered.com/app/3722330/Shift_At_Midnight/" target="_blank" rel="noopener"
+        class="btn-outline">
+        STEAM VERSION
+      </a>
+    
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       Left Vertical Line Timeline Navigation (100% Matching UI/02.webp)
+       ========================================================================== -->
+  <aside class="timeline-sidebar" aria-label="Page Navigation Timeline">
+    <div class="timeline-track">
+      <div class="timeline-item active" data-target="index.html">
+        <div class="timeline-node"></div>
+        <span class="timeline-label">01 Web Game</span>
+      </div>
+      <div class="timeline-item" data-target="story.html">
+        <div class="timeline-node"></div>
+        <span class="timeline-label">02 Story & Lore</span>
+      </div>
+      <div class="timeline-item" data-target="characters.html">
+        <div class="timeline-node"></div>
+        <span class="timeline-label">03 Characters</span>
+      </div>
+      <div class="timeline-item" data-target="gameplay.html">
+        <div class="timeline-node"></div>
+        <span class="timeline-label">04 Gameplay Guide</span>
+      </div>
+      <div class="timeline-item" data-target="blog.html">
+        <div class="timeline-node"></div>
+        <span class="timeline-label">05 Dev Blog</span>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ==========================================================================
+       Main Content Container Area
+       ========================================================================== -->
+  <main class="main-wrapper">
+
+    <!-- ----------------------------------------------------------------------
+         Section 01: Hero Banner & Full Bleed Atmospheric Screen
+         ---------------------------------------------------------------------- -->
+    <section id="hero">
+      <div class="hero-bg-layer" style="background-image: url('imgs/generated/webp/hero_bg_v3.webp');"></div>
+      <div class="hero-overlay"></div>
+      <canvas id="hero-canvas"></canvas>
+
+      <div class="section-container">
+        <div class="hero-content-grid">
+
+          <div class="hero-text-block">
+            <div class="hero-badge-list">
+              <span class="badge-tag"
+                style="background: rgba(46, 204, 113, 0.2); color: #2ecc71; border-color: #2ecc71;">🌐 100% FREE IN
+                BROWSER</span>
+              <span class="badge-tag">NO DOWNLOAD NEEDED</span>
+              <span class="badge-tag">INSTANT WEBGL PORT</span>
+            </div>
+
+            <h1 class="hero-title">
+              SHIFT AT <span class="text-gold">MIDNIGHT</span>
+            </h1>
+
+            <p class="hero-description">
+              Play <strong>Shift At Midnight free online in your web browser</strong>! Experience the full WebGL co-op
+              horror edition with zero downloads required. Work together across randomly generated midnight shifts to
+              interrogate customers and spot monsters pretending to be human.
+            </p>
+
+            <div class="hero-cta-group">
+              <button class="btn-primary btn-lg btn-play-demo" id="hero-btn-play">
+                <span>PLAY FREE IN BROWSER NOW</span>
+              </button>
+              <a href="https://store.steampowered.com/app/3722330/Shift_At_Midnight/" target="_blank" rel="noopener"
+                class="btn-outline btn-lg">
+                🛒 OFFICIAL STEAM PAGE
+              </a>
+            </div>
+
+            <div class="steam-rating-badge">
+              <span class="rating-score">⚡ INSTANT BROWSER PLAY</span>
+              <span class="rating-info">Optimized for Chrome, Edge, Firefox & Safari | High Performance WebGL</span>
+            </div>
+          </div>
+
+          <div class="hero-trailer-block">
+            <div class="hero-trailer-card">
+              <!-- Official Poster Demo.jpg integrated here! -->
+              <div class="trailer-thumbnail"
+                style="background-image: url('imgs/official_poster.webp'); background-size: contain; background-repeat: no-repeat; background-color: #000;">
+                <button class="play-overlay-btn btn-play-demo" aria-label="Play game online free in browser">▶</button>
+              </div>
+              <div class="trailer-caption">
+                <span>OFFICIAL GAME POSTER & WEB DEMO</span>
+                <span style="color: var(--accent-yellow); font-size: 0.8rem;">[CLICK TO PLAY FREE ONLINE]</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Official Poster Highlight Banner
+         ---------------------------------------------------------------------- -->
+    <div style="background: var(--bg-card); border-y: 1px solid var(--border-highlight); padding: var(--space-6) 0;">
+      <div class="section-container"
+        style="padding-top:0; padding-bottom:0; display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); flex-wrap: wrap;">
+        <div style="display: flex; align-items: center; gap: var(--space-4);">
+          <img src="imgs/official_poster.webp" alt="Shift At Midnight Poster"
+            style="height: 70px; border-radius: 4px; border: 1px solid var(--accent-yellow);">
+          <div>
+            <h4 style="color:#fff; font-family:var(--font-display); font-size:1.2rem; margin-bottom: 2px;">READY TO TEST
+              YOUR DETECTIVE INSTINCTS?</h4>
+            <p style="color:var(--text-muted); font-size:0.88rem;">Play the complete WebGL horror edition directly in
+              your browser. Completely free, no registration required.</p>
+          </div>
+        </div>
+        <button class="btn-primary btn-play-demo">▶ LAUNCH BROWSER GAME</button>
+      </div>
+    </div>
+
+
+
+    <!-- ----------------------------------------------------------------------
+         Section 02: Story & Lore Section
+         ---------------------------------------------------------------------- -->
+    <section id="story">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">02 / THE MIDNIGHT LORE</span>
+          <h2 class="section-title">SURVIVE THE NIGHT SHIFT ONLINE</h2>
+          <p class="section-subtitle">
+            Experience <strong>Shift At Midnight</strong> free in your browser. Managing a remote highway gas station at
+            3:00 AM sounds simple enough—until the customers stopping by start acting unnaturally strange.
+          </p>
+        </div>
+
+        <div class="story-grid">
+          <div class="story-card">
+            <h3 style="color:#fff; font-family:var(--font-display); font-size:1.6rem; margin-bottom:12px;">AN
+              UNFORGIVING 1990S NIGHTMARE IN YOUR BROWSER</h3>
+            <p class="story-text">
+              Set in the autumn of 1998, <strong>Shift At Midnight</strong> places you and up to two squadmates inside
+              an isolated gas station surrounded by dense, black fog. Our free web browser port delivers the full
+              atmospheric experience right inside your browser window.
+            </p>
+            <p class="story-text">
+              Strange reports have broadcast across local ham radios: monstrous entities known as <em>Doppelgangers</em>
+              are wandering the backroads. They mimic human voices, wear stolen faces, and attempt to buy cigarettes,
+              gas, or candy bars like regular patrons.
+            </p>
+          </div>
+
+          <div class="story-card">
+            <h3 style="color:#fff; font-family:var(--font-display); font-size:1.6rem; margin-bottom:12px;">ONE MISTAKE
+              CHANGES EVERYTHING</h3>
+            <p class="story-text">
+              Every customer that enters your store in <strong>Shift At Midnight</strong> must be treated as a potential
+              shape-shifting predator. Interrogate them, demand physical ID cards, check driver records in your terminal
+              computer, and observe facial expressions.
+            </p>
+            <p class="story-text">
+              Approve a genuine human customer, and you earn your nightly wages. But let a single doppelganger pass
+              through the doors into the night, and it will return minutes later in its horrifying true form to tear
+              your store apart.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 03: Characters & Doppelgangers Dossier
+         ---------------------------------------------------------------------- -->
+    <section id="characters" style="background: var(--bg-surface);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">03 / CHARACTER & CREATURE DOSSIER</span>
+          <h2 class="section-title">DETECTIVE SQUAD & ANOMALY ARCHIVE</h2>
+          <p class="section-subtitle">
+            Study the documented entity types and squad members encountered while playing <strong>Shift At Midnight free
+              online</strong>.
+          </p>
+        </div>
+
+        <div class="character-tabs">
+          <button class="tab-btn active" data-tab="all">ALL PROFILES</button>
+          <button class="tab-btn" data-tab="human">DETECTIVE CREW</button>
+          <button class="tab-btn" data-tab="anomaly">DOPPELGANGER ENTITIES</button>
+        </div>
+
+        <div class="entity-grid">
+          <div class="entity-card" data-category="human">
+            <img src="imgs/generated/webp/blog_dev_log.webp" alt="Shift Lead Detective" class="entity-avatar">
+            <div class="entity-content">
+              <span class="entity-danger-badge" style="background:rgba(0,180,216,0.2); color:var(--accent-cyan);">ROLE:
+                CASHIER DETECTIVE</span>
+              <h3 class="entity-name">Shift Lead Alex</h3>
+              <p class="entity-traits">
+                Expert at ID verification and computer database search. Armed with a UV flashlight and emergency shotgun
+                under the checkout desk.
+              </p>
+            </div>
+          </div>
+
+          <div class="entity-card" data-category="anomaly">
+            <img src="imgs/official_poster.webp" alt="Skinwalker Entity" class="entity-avatar"
+              style="object-fit: cover; object-position: right center;">
+            <div class="entity-content">
+              <span class="entity-danger-badge">DANGER: EXTREME</span>
+              <h3 class="entity-name">The Skinwalker Mimic</h3>
+              <p class="entity-traits">
+                Featured on the official poster! Steals human clothes and facial skin. Holds fake ID cards claiming
+                "REAL HUMAN".
+              </p>
+            </div>
+          </div>
+
+          <div class="entity-card" data-category="anomaly">
+            <img src="imgs/generated/webp/entity_mimic.webp" alt="Vocal Defective Entity" class="entity-avatar">
+            <div class="entity-content">
+              <span class="entity-danger-badge">DANGER: HIGH</span>
+              <h3 class="entity-name">Vocal Defective</h3>
+              <p class="entity-traits">
+                Copies human greetings using pre-recorded radio snippets. Answers questions with unnatural delays and
+                repeats sentences backwards.
+              </p>
+            </div>
+          </div>
+
+          <div class="entity-card" data-category="anomaly">
+            <img src="imgs/generated/webp/entity_shadow.webp" alt="Shadow Stalker Entity" class="entity-avatar">
+            <div class="entity-content">
+              <span class="entity-danger-badge">DANGER: CRITICAL</span>
+              <h3 class="entity-name">Shadow Stalker</h3>
+              <p class="entity-traits">
+                Lurks around gas pumps in pitch darkness. Disables fluorescent lights, moves silent as dust, and attacks
+                players who wander alone.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 04: Gameplay Features Component
+         ---------------------------------------------------------------------- -->
+    <section id="features">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">04 / GAMEPLAY MECHANICS</span>
+          <h2 class="section-title">WHY SHIFT AT MIDNIGHT THRIVES IN BROWSER</h2>
+          <p class="section-subtitle">
+            A sinister fusion of store management simulation, high-stakes detective interrogation, and co-op survival
+            horror accessible directly in your web browser.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">📦</div>
+            <h3 class="feature-title">Store Management</h3>
+            <p class="feature-desc">
+              Keep shelves fully stocked, clean up mysterious spills, take truck deliveries, and serve customers
+              quickly
+              to meet your nightly revenue quotas.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🕵️‍♂️</div>
+            <h3 class="feature-title">Detective Interrogation</h3>
+            <p class="feature-desc">
+              Examine IDs under ultraviolet light, cross-reference driver names in the store computer system, and
+              spot
+              unnerving twitching or speech defects.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🚪</div>
+            <h3 class="feature-title">Barricade & Traps</h3>
+            <p class="feature-desc">
+              When alarms blare, grab wooden planks to nail doors shut, deploy razor-wire traps on windows, and hide
+              inside closets until dawn.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🎙️</div>
+            <h3 class="feature-title">Proximity Voice Chat</h3>
+            <p class="feature-desc">
+              Communicate with up to 3 squadmates using realistic directional 3D audio in browser. Whispering is
+              key—monsters can hear you through closed doors!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 05: Game Tutorial & Survival Guide
+         ---------------------------------------------------------------------- -->
+    <section id="tutorial" style="background: var(--bg-surface);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">05 / SURVIVAL MANUAL & GAME TUTORIAL</span>
+          <h2 class="section-title">MASTERING THE MIDNIGHT SHIFT PROTOCOL</h2>
+          <p class="section-subtitle">
+            Follow this official step-by-step tutorial to survive your shift in <strong>Shift At Midnight free online
+              edition</strong>.
+          </p>
+        </div>
+
+        <div class="guide-steps-list">
+          <div class="guide-step-card">
+            <div class="step-number">01</div>
+            <div class="step-info">
+              <h3>STEP 1: DEMAND IDENTIFICATION & VERIFY DATA</h3>
+              <p>
+                When a customer approaches the register in <strong>Shift At Midnight</strong>, immediately ask for their
+                Driver's License. Open the terminal desktop and type their full name into the municipal database. Ensure
+                ID expiration date and height match records.
+              </p>
+            </div>
+            <div class="step-image">
+              <img src="imgs/generated/webp/doppelganger_interrogation.webp"
+                alt="Interrogating a customer in Shift At Midnight">
+            </div>
+          </div>
+
+          <div class="guide-step-card">
+            <div class="step-number">02</div>
+            <div class="step-info">
+              <h3>STEP 2: INSPECT FACIAL ANOMALIES & VOICE SPEECH</h3>
+              <p>
+                Doppelgangers cannot perfectly replicate human anatomy. Use your flashlight to check for asymmetric
+                pupils, elongated jawlines, or skin discoloration. Listen closely to their voice—if speech sounds
+                reversed or delayed, press the emergency alarm button!
+              </p>
+            </div>
+            <div class="step-image">
+              <img src="imgs/official_poster.webp" alt="Inspecting customer anomalies in Shift At Midnight">
+            </div>
+          </div>
+
+          <div class="guide-step-card">
+            <div class="step-number">03</div>
+            <div class="step-info">
+              <h3>STEP 3: EXECUTE OR INITIATE LOCKDOWN BARRICADE</h3>
+              <p>
+                If an anomaly escapes into the parking lot, immediately retrieve hammer and wooden planks to board up
+                front doors, arm tripwire explosives, and turn off store lights to hide.
+              </p>
+            </div>
+            <div class="step-image">
+              <img src="imgs/generated/webp/barricade_survival.webp"
+                alt="Barricading gas station doors in Shift At Midnight">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 06: Media & Screenshot Gallery
+         ---------------------------------------------------------------------- -->
+    <section id="media">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">06 / MEDIA & SCREENSHOT GALLERY</span>
+          <h2 class="section-title">VISUAL GALLERY & IN-GAME ACTION</h2>
+          <p class="section-subtitle">
+            Explore authentic high-resolution screenshots and official poster graphics from <strong>Shift At
+              Midnight</strong>.
+          </p>
+        </div>
+
+        <div class="media-gallery-grid">
+          <div class="media-item">
+            <img src="imgs/official_poster.webp" alt="Official Shift At Midnight Poster">
+            <div class="media-overlay">🖼OFFICIAL GAME POSTER (NEW DEMO)</div>
+          </div>
+
+          <div class="media-item">
+            <img src="imgs/generated/webp/media_1.webp" alt="UV Flashlight Inspection">
+            <div class="media-overlay">🔍 UV ID INSPECTION SCREENSHOT</div>
+          </div>
+
+          <div class="media-item">
+            <img src="imgs/generated/webp/media_2.webp" alt="Rainy Midnight Gas Station">
+            <div class="media-overlay">🌧HIGHWAY GAS STATION AT 3:00 AM</div>
+          </div>
+
+          <div class="media-item">
+            <img src="imgs/generated/webp/media_3.webp" alt="Store Barricade Lockdown">
+            <div class="media-overlay">🔨 EMERGENCY BARRICADE LOCKDOWN</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 07: Gameplay Video Showcase
+         ---------------------------------------------------------------------- -->
+    <section id="showcase">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">07 / GAMEPLAY VIDEO SHOWCASE</span>
+          <h2 class="section-title">SURVIVAL IN ACTION: CLIPS & TEASERS</h2>
+          <p class="section-subtitle">
+            Witness the claustrophobic atmosphere, shape-shifting encounters, and high-tension gameplay loops.
+          </p>
+        </div>
+
+        <div class="video-grid">
+          <div class="video-card" id="video-card-1">
+            <div class="video-wrapper">
+              <video src="imgs/video1.webm" autoplay loop muted playsinline></video>
+              <div class="video-scanlines"></div>
+              <div class="video-play-overlay">
+                <span class="play-icon">/span>
+              </div>
+            </div>
+            <div class="video-body">
+              <span class="video-meta">TEASER CLIPS // 0:30</span>
+              <h3 class="video-card-title">Midnight Shift Environment Loop</h3>
+              <p class="video-excerpt">Explore the eerie fluorescent lit store aisles, heavy rain on windows, and tense
+                gas station surroundings.</p>
+            </div>
+          </div>
+
+          <div class="video-card" id="video-card-2">
+            <div class="video-wrapper">
+              <video src="imgs/video2.webm" autoplay loop muted playsinline></video>
+              <div class="video-scanlines"></div>
+              <div class="video-play-overlay">
+                <span class="play-icon">/span>
+              </div>
+            </div>
+            <div class="video-body">
+              <span class="video-meta">GAMEPLAY PREVIEW // 0:45</span>
+              <h3 class="video-card-title">Entity Encounter & Anomalies</h3>
+              <p class="video-excerpt">Watch a squad encounter anomalous doppelganger customers with deformed faces
+                attempting store entry.</p>
+            </div>
+          </div>
+
+          <div class="video-card" id="video-card-3">
+            <div class="video-wrapper">
+              <video src="imgs/video3.webm" autoplay loop muted playsinline></video>
+              <div class="video-scanlines"></div>
+              <div class="video-play-overlay">
+                <span class="play-icon">/span>
+              </div>
+            </div>
+            <div class="video-body">
+              <span class="video-meta">MECHANICS SHOWCASE // 1:00</span>
+              <h3 class="video-card-title">Interrogation & UV Flashlight</h3>
+              <p class="video-excerpt">Learn the crucial steps of screening ID cards, checking logbooks, and using UV
+                lights to reveal anomaly marks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 07: Dev Blog & Update News
+         ---------------------------------------------------------------------- -->
+    <section id="blog" style="background: var(--bg-surface);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">07 / OFFICIAL BLOG & PATCH UPDATES</span>
+          <h2 class="section-title">DEV BLOG & LATEST ANNOUNCEMENTS</h2>
+          <p class="section-subtitle">
+            Stay informed on major updates, upcoming Q4 Endless Mode features, and developer insights for <strong>Shift
+              At Midnight</strong>.
+          </p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <img src="imgs/generated/webp/blog_endless_mode.webp" alt="Endless Mode Update" class="blog-thumb">
+            <div class="blog-body">
+              <span class="blog-meta">ANNOUNCEMENT // Q4 2026 UPDATE</span>
+              <h3 class="blog-title">MAJOR ENDLESS MODE UPDATE ANNOUNCED FOR Q4 2026</h3>
+              <p class="blog-excerpt">
+                We are thrilled to reveal a huge free content update coming to <em>Shift At Midnight</em>! Prepare for
+                non-stop randomly generated shifts, brand-new doppelganger customer types, custom trap crafting recipes,
+                and nightmarish boss encounters.
+              </p>
+              <a href="#" class="blog-read-link">READ FULL ANNOUNCEMENT ➔</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <img src="imgs/generated/webp/blog_dev_log.webp" alt="Proximity Voice Tech" class="blog-thumb">
+            <div class="blog-body">
+              <span class="blog-meta">DEV LOG #04 // SOUND DESIGN</span>
+              <h3 class="blog-title">CRAFTING SPATIAL PROXIMITY VOICE HORROR IN SHIFT AT MIDNIGHT</h3>
+              <p class="blog-excerpt">
+                Learn how our audio team built realistic acoustic reverb, wall occlusion, and monster radio interception
+                to make every whispered conversation in your squad feel terrifyingly real.
+              </p>
+              <a href="#" class="blog-read-link">READ DEV LOG ➔</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <img src="imgs/generated/webp/gas_station_store.webp" alt="Patch 1.05 Release Notes" class="blog-thumb">
+            <div class="blog-body">
+              <span class="blog-meta">PATCH NOTES // VER 1.05</span>
+              <h3 class="blog-title">PATCH 1.05 RELEASED: ANOMALY AI IMPROVEMENTS & BALANCE</h3>
+              <p class="blog-excerpt">
+                Patch 1.05 brings smarter customer AI behavior, fixes door barricade physics, refines UV flashlight
+                battery drain, and optimizes WebGL player loading times for online browser play!
+              </p>
+              <a href="#" class="blog-read-link">VIEW PATCH NOTES ➔</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 08: Web Port Info & Disclaimer (Addressing User Prompt #2)
+         ---------------------------------------------------------------------- -->
+    <section id="about">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">08 / ABOUT THIS WEB EDITION</span>
+          <h2 class="section-title">FREE ONLINE WEBGL GAMING EDITION</h2>
+          <p class="section-subtitle">
+            Enjoy the thrill of <strong>Shift At Midnight</strong> directly inside your web browser.
+          </p>
+        </div>
+
+        <div class="about-box">
+          <div class="about-text">
+            <h3>FREE ONLINE BROWSER PORT FOR PLAYERS WORLDWIDE</h3>
+            <p>
+              This website provides a high-performance **WebGL browser edition of Shift At Midnight**, allowing horror
+              game enthusiasts to jump into the night shift instantly without downloading software or buying expensive
+              hardware.
+            </p>
+            <p>
+              <strong>Disclaimer & Legal Notice:</strong> This web edition is an independent, non-commercial WebGL
+              browser port created to allow users to play and test the game online. It is not directly affiliated with,
+              sponsored by, or officially endorsed by the original game developers (Bun Muen) or publisher (Kwalee). All
+              original game trademarks and assets belong to their respective copyright holders.
+            </p>
+
+            <div class="social-links-group">
+              <button class="btn-primary btn-play-demo">PLAY FREE IN BROWSER</button>
+              <a href="https://store.steampowered.com/app/3722330/Shift_At_Midnight/" target="_blank" rel="noopener"
+                class="btn-outline">🎮 SUPPORT ORIGINAL ON STEAM</a>
+            </div>
+          </div>
+
+          <div class="about-media">
+            <img src="imgs/official_poster.webp" alt="Shift At Midnight Official Poster Artwork"
+              style="border-radius:6px; border:1px solid var(--accent-yellow);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 09: System Requirements & Specs Matrix
+         ---------------------------------------------------------------------- -->
+    <section id="specs" style="background: var(--bg-surface);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">09 / SYSTEM REQUIREMENTS</span>
+          <h2 class="section-title">HARDWARE & BROWSER COMPATIBILITY</h2>
+          <p class="section-subtitle">
+            Check if your browser setup is ready to launch <strong>Shift At Midnight free online</strong>.
+          </p>
+        </div>
+
+        <div class="specs-grid">
+          <div class="specs-card">
+            <h3>MINIMUM BROWSER SPECS</h3>
+            <table class="specs-table">
+              <tr>
+                <td class="label">BROWSER</td>
+                <td class="val">Chrome 90+, Edge 90+, Firefox 88+</td>
+              </tr>
+              <tr>
+                <td class="label">WEBGL</td>
+                <td class="val">WebGL 2.0 Enabled</td>
+              </tr>
+              <tr>
+                <td class="label">MEMORY</td>
+                <td class="val">4 GB System RAM</td>
+              </tr>
+              <tr>
+                <td class="label">GRAPHICS</td>
+                <td class="val">Integrated Intel HD 620 or Better</td>
+              </tr>
+              <tr>
+                <td class="label">INSTALLATION</td>
+                <td class="val">None (100% In-Browser Play)</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="specs-card">
+            <h3>RECOMMENDED SPECS</h3>
+            <table class="specs-table">
+              <tr>
+                <td class="label">BROWSER</td>
+                <td class="val">Latest 64-bit Chrome / Edge / Firefox</td>
+              </tr>
+              <tr>
+                <td class="label">WEBGL</td>
+                <td class="val">WebGL 2.0 with Hardware Acceleration</td>
+              </tr>
+              <tr>
+                <td class="label">MEMORY</td>
+                <td class="val">8 GB System RAM</td>
+              </tr>
+              <tr>
+                <td class="label">GRAPHICS</td>
+                <td class="val">NVIDIA GTX 1050 / AMD RX 560 or Better</td>
+              </tr>
+              <tr>
+                <td class="label">AUDIO</td>
+                <td class="val">Headphones Recommended for 3D Voice</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 10: Legal & Protocols Dedicated Section
+         ---------------------------------------------------------------------- -->
+    <section id="legal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">10 / LEGAL PROTOCOLS & COMPLIANCE</span>
+          <h2 class="section-title">TERMS, PRIVACY & SAFETY POLICIES</h2>
+          <p class="section-subtitle">
+            Review official agreements, player privacy statements, and photosensitive health disclaimers for
+            <strong>Shift At Midnight online browser edition</strong>.
+          </p>
+        </div>
+
+        <div class="legal-accordion-grid">
+          <div class="legal-card">
+            <h3>SOFTWARE SERVICE TERMS</h3>
+            <p>Read the official license agreement regarding free web browser access, non-commercial usage, and binary
+              protection.</p>
+            <button class="btn-outline" data-legal="terms">READ TERMS OF SERVICE</button>
+          </div>
+
+          <div class="legal-card">
+            <h3>PLAYER PRIVACY POLICY</h3>
+            <p>Learn how online session tokens and diagnostic WebGL logs are handled safely without privacy compromises.
+            </p>
+            <button class="btn-outline" data-legal="privacy">READ PRIVACY POLICY</button>
+          </div>
+
+          <div class="legal-card">
+            <h3>HEALTH WARNING & DISCLAIMER</h3>
+            <p>Important notices on photosensitive seizure safety, flashing light warnings, and mature horror content
+              ratings.</p>
+            <button class="btn-outline" data-legal="disclaimer">READ HEALTH DISCLAIMER</button>
+          </div>
+
+          <div class="legal-card">
+            <h3>PLAYER CODE OF CONDUCT</h3>
+            <p>Community guidelines for proximity voice chat etiquette, fair play, and online co-op squad teamwork.</p>
+            <button class="btn-outline" data-legal="conduct">READ CODE OF CONDUCT</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 11: Core Call-To-Action (Final CTA)
+         ---------------------------------------------------------------------- -->
+    <section id="cta-banner"
+      style="background: linear-gradient(180deg, rgba(10, 12, 16, 0.9) 0%, rgba(26, 8, 10, 0.95) 100%), url('imgs/generated/webp/hero_bg_v3.webp') no-repeat center center; background-size: cover; border-top: 1px solid rgba(230, 57, 70, 0.25); border-bottom: 1px solid rgba(230, 57, 70, 0.25);">
+      <div class="section-container" style="text-align: center; padding: var(--space-16) var(--space-8);">
+        <h2 class="cta-title"
+          style="font-family: var(--font-display); font-size: 3.2rem; font-weight: 900; letter-spacing: 3px; color: #fff; margin-bottom: var(--space-4); text-shadow: 0 0 20px rgba(230, 57, 70, 0.5); text-transform: uppercase;">
+          The Night Shift Awaits.<br>Will You <span
+            style="color: var(--accent-red); text-shadow: 0 0 10px rgba(230, 57, 70, 0.8);">Survive?</span>
+        </h2>
+        <p class="cta-desc"
+          style="color: var(--text-muted); font-size: 1.1rem; max-width: 620px; margin: 0 auto var(--space-8) auto; line-height: 1.8;">
+          Join three-player co-op detective squads, interrogate doppelganger entities, and survive until 6:00 AM. Start
+          playing the free WebGL teaser immediately or add the full game to your Steam Wishlist.
+        </p>
+        <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+          <button class="btn btn-primary btn-lg btn-play-demo" style="box-shadow: 0 0 25px rgba(255, 193, 7, 0.4);">
+            ▶ PLAY FREE DEMO NOW
+          </button>
+          <a href="https://store.steampowered.com/app/3722330/Shift_At_Midnight/" target="_blank" rel="noopener"
+            class="btn btn-outline btn-lg"
+            style="border-color: var(--accent-red); color: var(--accent-red); box-shadow: 0 0 15px rgba(230, 57, 70, 0.2); text-decoration: none;">
+            🎮 WISHLIST ON STEAM
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         Section 12: Frequently Asked Questions (FAQ Accordion)
+         ---------------------------------------------------------------------- -->
+    <section id="faq" style="background: var(--bg-surface);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">12 / FREQUENTLY ASKED QUESTIONS</span>
+          <h2 class="section-title">COMMON PROTOCOLS & FAQ</h2>
+          <p class="section-subtitle">
+            Answers to technical specifications, free WebGL play, and Steam release queries.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">01 //</span>
+                Is the Web Edition of Shift At Midnight completely free?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes, this browser edition is 100% free to play. It is optimized to run directly inside any modern
+                desktop web browser without requiring any downloads, sign-ups, or plugins.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">02 //</span>
+                Does this WebGL version support multiplayer co-op?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                No, the WebGL browser edition is a specialized solo atmospheric teaser to demonstrate the core
+                interrogation and anomaly mechanics. The full 3-player co-op mode with integrated proximity voice chat
+                is exclusive to the official Steam release.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">03 //</span>
+                What are the minimum system requirements for browser play?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                You only need a modern desktop browser (Chrome, Edge, Firefox, or Safari 15+) with WebGL 2 enabled.
+                Having hardware acceleration enabled in browser settings is highly recommended to maintain a steady 60
+                FPS frame rate.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">04 //</span>
+                Why is the WebGL loading screen taking too long or failing?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                This is usually due to high network traffic or strict browser security settings. Some ad-blockers or
+                privacy extensions may block cross-origin requests to our asset R2 bucket. Try whitelisting the site or
+                disabling extensions that block media requests.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">05 //</span>
+                Is there a mobile version available?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Currently, <em>Shift At Midnight</em> is optimized strictly for desktop play since it requires keyboard
+                and mouse controls (WASD movement, cursor look). Additionally, mobile browsers lack the RAM needed to
+                execute the WebGL engine stably.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">06 //</span>
+                How do I report bugs or anomalies found in the Web Edition?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                You can report any technical issues or gameplay bugs on our official Steam Community Hub or by joining
+                our Discord server. Please include your browser version and system specifications in your report.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">07 //</span>
+                Is my browser progress saved?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                The WebGL teaser is a short session-based experience that does not require saving. Once you complete the
+                shift or exit the browser, the session resets. The full Steam version will support full cloud saves,
+                achievements, and unlockables.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">08 //</span>
+                What controls are used to play the Web Edition?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Use WASD keys to move, Shift to run, Space to jump, and the Mouse to look around. Left click interacts
+                with objects, doors, and the terminal. Right click zooms, and pressing 'F' toggles your flashlight.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">09 //</span>
+                How do I detect doppelganger entities?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                You must carefully verify each customer's identification cards against the daily logbook. Look closely
+                for visual deformities, mismatching details, or anomalous marking. When in doubt, scan them with the UV
+                light or run a diagnostic test.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">10 //</span>
+                Why does the WebGL canvas lock my mouse cursor?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                The WebGL player utilizes the browser Pointer Lock API to enable 360-degree mouse looking without the
+                cursor leaving the screen. Press 'ESC' at any time to unlock your cursor and reveal your mouse pointer.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">11 //</span>
+                Can I stream the Web Edition on Twitch or YouTube?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Absolutely! You are fully encouraged to stream, record, and share gameplay clips of the <em>Shift At
+                  Midnight</em> Web Edition. No special copyright permission is required for non-commercial content
+                creation.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">12 //</span>
+                Is this web port officially affiliated with the main developer?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                This web edition is an independent, non-commercial WebGL browser port created to allow users to play and
+                test the game online. All original game trademarks and assets belong to their respective copyright
+                holders.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">13 //</span>
+                Why do I hear static and audio interference during gameplay?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                The game utilizes custom spatial audio and vintage VHS filter effects to build dread. Hearing radio
+                static or proximity interference indicates an anomaly is nearby. Wearing headphones is highly
+                recommended for the best experience.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">14 //</span>
+                How do I adjust graphics quality if the game is lagging?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Open the in-game settings menu by pressing 'ESC'. You can reduce the rendering resolution, toggle VHS
+                scanlines, or disable dynamic shadows to significantly boost performance on lower-spec hardware.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>
+                <span class="faq-num">15 //</span>
+                When will the full version of Shift At Midnight release on Steam?
+              </span>
+              <div class="faq-icon-wrapper">
+                <div class="faq-icon-line horizontal"></div>
+                <div class="faq-icon-line vertical"></div>
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p>
+                The full Steam release is currently scheduled for Q4 2026. You can wishlist the game on Steam right now
+                to get notified of the exact release date, playtest opportunities, and official launch discounts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+
+  <!-- ==========================================================================
+       Footer Component & Social Links
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          SHIFT AT <span class="highlight">MIDNIGHT</span>
+        </a>
+        <p>
+          Play Shift At Midnight free online in your web browser. Interrogate customers, spot shape-shifting
+          doppelgangers, and survive your midnight shift.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>NAVIGATION</h4>
+        <ul>
+          <li><a href="index.html">Free Web Demo</a></li>
+          <li><a href="story.html">Story & Lore</a></li>
+          <li><a href="characters.html">Characters</a></li>
+          <li><a href="gameplay.html">Gameplay & Guides</a></li>
+          <li><a href="blog.html">Dev Updates</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>POPULAR GUIDES</h4>
+        <ul>
+          <li><a href="guide-night-14-hardest-shift-survival.html">Night 14 Survival Guide</a></li>
+          <li><a href="guide-multiplayer-connection-fix.html">Multiplayer & Online Fix</a></li>
+          <li><a href="guide-how-to-play-on-macbook.html">Play on Mac & Chromebook</a></li>
+          <li><a href="guide-how-to-play-online-unblocked.html">Play Unblocked Edition</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>COMMUNITY & STEAM</h4>
+        <ul>
+          <li><a href="https://store.steampowered.com/app/3722330/Shift_At_Midnight/" target="_blank"
+              rel="noopener">Official Steam Store</a></li>
+          <li><a href="https://discord.gg/shiftatmidnight" target="_blank" rel="noopener">Official Discord</a></li>
+          <li><a href="https://x.com/ShiftAtMidnight" target="_blank" rel="noopener">Twitter / X</a></li>
+          <li><a href="https://steamcommunity.com/app/3722330" target="_blank" rel="noopener">Community Hub</a></li>
+          <li><a href="https://tomohub.app/" target="_blank" rel="noopener nofollow" title="TomoHub - Gaming Community & Guides">TomoHub</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>POLICIES & DISCLAIMER</h4>
+        <ul>
+          <li><a href="protocols.html" data-legal="terms">Terms of Service</a></li>
+          <li><a href="protocols.html" data-legal="privacy">Privacy Policy</a></li>
+          <li><a href="protocols.html" data-legal="disclaimer">Health Disclaimer</a></li>
+          <li><a href="protocols.html" data-legal="conduct">Code of Conduct</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Shift At Midnight Web Edition. Independent free web browser port. Original game created by Bun Muen &
+        Kwalee.</span>
+      <span>Support: <a href="/cdn-cgi/l/email-protection#dfacaaafafb0adab9facb7b6b9abbeabb2b6bbb1b6b8b7abf1bcbc" style="color: var(--accent-yellow); text-decoration: underline;"><span class="__cf_email__" data-cfemail="c3b0b6b3b3acb1b783b0abaaa5b7a2b7aeaaa7adaaa4abb7eda0a0">[email&#160;protected]</span></a> | Play Free Online in Browser</span>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Modal 01: Playable WebGL Game Container Modal
+       ========================================================================== -->
+  <div class="modal-backdrop" id="modal-game">
+    <div class="game-modal-container">
+      <div class="game-modal-header">
+        <span>⚡ SHIFT AT MIDNIGHT — FREE ONLINE BROWSER EDITION</span>
+        <div style="margin-left: auto; display: flex; gap: 15px; align-items: center;">
+          <button id="btn-fullscreen-game" title="Enter Fullscreen"
+            style="background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); color: white; border-radius: 4px; padding: 4px 12px; cursor: pointer; font-family: var(--font-display); font-size: 0.8rem; letter-spacing: 1px; transition: all 0.2s;"
+            onmouseover="this.style.background='rgba(255,255,255,0.2)'"
+            onmouseout="this.style.background='rgba(255,255,255,0.1)'">⛶ FULLSCREEN</button>
+          <button class="btn-close-modal" id="btn-close-game" title="Close Game Modal">✕</button>
+        </div>
+      </div>
+      <div class="game-modal-body">
+        <div class="game-modal-layout">
+          <div class="game-canvas-wrapper">
+            <div id="game-loading-overlay">
+              <div class="loading-bg" style="background-image: url('imgs/official_poster.webp');"></div>
+              <div class="loading-content" id="loading-standard-content">
+                <div class="loading-spinner"></div>
+                <div class="loading-title">ESTABLISHING SECURE CONNECTION</div>
+                <div id="game-loading-text" class="loading-progress">Decrypting Engine Assets (0%)...</div>
+                <div class="loading-lore">"Do not trust any customer without a valid ID..."</div>
+                <button class="btn btn-primary" id="game-retry-btn" style="display:none; margin-top: var(--space-6); padding: 12px 28px; font-size: 0.85rem;">🔄 Retry</button>
+              </div>
+              <div class="loading-content" id="loading-mobile-warning"
+                style="display: none; max-width: 440px; padding: var(--space-6); text-align: center; z-index: 10;">
+                <div style="font-size: 2.5rem; margin-bottom: var(--space-2);">⚠️</div>
+                <div class="loading-title"
+                  style="color: var(--accent-red); margin-bottom: var(--space-4); letter-spacing: 2px;">COMPATIBILITY
+                  WARNING</div>
+                <p
+                  style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-bottom: var(--space-6); text-align: left;">
+                  This is a 3D atmospheric horror game that **requires keyboard and mouse controls** (WASD keys to move,
+                  mouse to look around). Due to hardware limitations of mobile browsers, WebGL games easily run out of
+                  memory and crash on mobile devices.
+                </p>
+                <div style="display: flex; flex-direction: column; gap: var(--space-3); width: 100%;">
+                  <button class="btn btn-primary" id="btn-mobile-copy-link"
+                    style="width: 100%; justify-content: center; font-size: 0.85rem; padding: 12px;">
+                    🔗 Copy Link for PC
+                  </button>
+                  <button class="btn btn-outline" id="btn-mobile-continue"
+                    style="width: 100%; justify-content: center; opacity: 0.7; font-size: 0.75rem; padding: 10px; border-color: rgba(255,255,255,0.2);">
+                    Continue Anyway (Not Recommended)
+                  </button>
+                </div>
+              </div>
+            </div>
+            <canvas id="unity-game-canvas" tabindex="-1"></canvas>
+          </div>
+          <div class="game-modal-sidebar-ad">
+            <div class="custom-promo-sidebar">
+              <div class="promo-sidebar-title">RECOMMENDED</div>
+              <a href="https://clowntype.com" target="_blank" rel="noopener nofollow" class="promo-card">
+                <span class="promo-badge meme">VIRAL MEME QUIZ</span>
+                <span class="promo-name">Which Clown Are You?</span>
+                <span class="promo-sub">Take the 1-minute horror archetype test!</span>
+                <span class="promo-btn">START TEST ➔</span>
+              </a>
+              <a href="https://tomohub.app" target="_blank" rel="noopener nofollow" class="promo-card">
+                <span class="promo-badge hub">CREATIVE TOOL</span>
+                <span class="promo-name">TomoHub Mii Studio</span>
+                <span class="promo-sub">Create &amp; archive custom Nintendo Mii avatars</span>
+                <span class="promo-btn">CREATE MII ➔</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Modal 02: Legal Protocols Modal
+       ========================================================================== -->
+  <div class="modal-backdrop" id="modal-legal">
+    <div class="legal-modal-container">
+      <div class="game-modal-header">
+        <span id="legal-modal-title">LEGAL AGREEMENT & DISCLAIMER</span>
+        <button class="btn-close-modal" id="btn-close-legal" title="Close Modal">✕</button>
+      </div>
+      <div class="legal-modal-body" id="legal-modal-body">
+        <!-- Loaded dynamically via app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Scripts -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="app.js"></script>
+</body>
+
+</html>
